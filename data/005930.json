@@ -1,7 +1,7 @@
 {
   "stock_code": "005930",
   "corp_name": "삼성전자",
-  "updated_at": "2026-12-04T16:17:55.870501",
+  "updated_at": "2026-12-07T21:00:59.680858",
   "financials_yearly": [
     {
       "year": 2022,
@@ -31,39 +31,39 @@
     }
   ],
   "price": {
-    "current_price": 190900,
-    "prev_diff": -10100,
-    "prev_diff_rate": -5.02,
+    "current_price": 186100,
+    "prev_diff": -2700,
+    "prev_diff_rate": -1.43,
     "market_status": "CLOSE",
-    "traded_at": "2026-12-04T20:00:00.000000+09:00",
-    "per": 6.0,
+    "traded_at": "2026-12-07T20:00:00.000000+09:00",
+    "per": 5.85,
     "eps": 31809.0,
     "source": "naver_realtime"
   },
   "consensus": {
     "target_price": 458182,
     "recomm_mean": 4.0,
-    "consensus_date": "2026-12-03",
+    "consensus_date": "2026-12-04",
     "forward_eps": 45487.0,
-    "forward_per": 4.2,
-    "current_per": 6.0,
+    "forward_per": 4.09,
+    "current_per": 5.85,
     "current_eps": 31809.0,
     "week52_high": 380000.0,
     "week52_low": 102700.0,
     "industry_code": "278",
-    "current_price": 190900,
-    "prev_diff": -10100,
+    "current_price": 186100,
+    "prev_diff": -2700,
     "prev_diff_text": "하락",
-    "trade_date": "20261204"
+    "trade_date": "20261207"
   },
   "forward_valuation": {
     "forward_eps": 45487.0,
-    "forward_per": 4.2,
+    "forward_per": 4.09,
     "is_estimate": true,
     "note": "증권가 컨센서스 추정 EPS 기준 (네이버 모바일증권 API)"
   },
   "week52": {
-    "position_pct": 31.8
+    "position_pct": 30.1
   },
   "sector_comparison": {
     "domestic": {
@@ -72,32 +72,32 @@
         {
           "code": "000660",
           "name": "SK하이닉스",
-          "per": 4.85,
-          "forward_per": 3.58
+          "per": 4.69,
+          "forward_per": 3.47
         },
         {
           "code": "402340",
           "name": "SK스퀘어",
-          "per": 2.47,
-          "forward_per": 2.1
+          "per": 2.36,
+          "forward_per": 2.0
         },
         {
           "code": "042700",
           "name": "한미반도체",
-          "per": 84.8,
+          "per": 83.46,
           "forward_per": null
         },
         {
           "code": "036930",
           "name": "주성엔지니어링",
-          "per": 266.67,
+          "per": 248.39,
           "forward_per": null
         },
         {
           "code": "007660",
           "name": "이수페타시스",
-          "per": 26.21,
-          "forward_per": 21.07
+          "per": 25.84,
+          "forward_per": 20.78
         }
       ]
     },
@@ -109,56 +109,71 @@
     }
   },
   "technical": {
-    "ma5": 193760.0,
-    "ma20": 190875.0,
-    "ma60": 226558.3,
+    "ma5": 192760.0,
+    "ma20": 190830.0,
+    "ma60": 225168.3,
     "ma_alignment": "혼조",
-    "rsi14": 46.0,
+    "rsi14": 43.9,
     "macd": {
-      "macd": -7651.81,
-      "signal": -10617.76,
-      "histogram": 2965.95
+      "macd": -7433.14,
+      "signal": -9980.84,
+      "histogram": 2547.69
     },
-    "volume_surge_ratio": 1.48
+    "volume_surge_ratio": 0.9
   },
   "supply_demand": {
     "days_used": 5,
-    "foreigner_net_sum": 9487207.0,
-    "institution_net_sum": 2038316.0,
-    "individual_net_sum": -11017331.0,
-    "foreigner_streak_days": -1
+    "foreigner_net_sum": 3637142.0,
+    "institution_net_sum": 2886481.0,
+    "individual_net_sum": -6196439.0,
+    "foreigner_streak_days": -2
   },
   "scores": {
     "short_term": {
       "score": 60,
       "factors": {
         "ma_alignment": "혼조",
-        "rsi14": 46.0,
-        "macd_histogram": 2965.95,
-        "volume_surge_ratio": 1.48
+        "rsi14": 43.9,
+        "macd_histogram": 2547.69,
+        "volume_surge_ratio": 0.9
       },
       "note": "이동평균 배열 + RSI + MACD + 거래량. 확정 매매신호 아님(참고용)."
     },
     "mid_term": {
-      "score": 72,
+      "score": 69,
       "factors": {
-        "foreigner_streak_days": -1,
-        "foreigner_net_sum": 9487207.0,
-        "target_upside_pct": 140.0
+        "foreigner_streak_days": -2,
+        "foreigner_net_sum": 3637142.0,
+        "target_upside_pct": 146.2
       },
       "note": "외국인 수급 추이 + 목표주가 괴리율. 확정 매매신호 아님(참고용)."
     },
     "long_term": {
-      "score": 77.7,
+      "score": 77.9,
       "factors": {
         "revenue_yoy_pct": 10.9,
-        "target_upside_pct": 140.0,
-        "week52_position_pct": 31.8
+        "target_upside_pct": 146.2,
+        "week52_position_pct": 30.1
       },
       "note": "성장률 + 목표주가 괴리율 + 52주위치. 자기 과거 PER밴드 비교는 아직 미반영. 확정 매매신호 아님(참고용)."
     }
   },
   "recent_disclosures": [
+    {
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "date": "20261207",
+      "rcept_no": "20261207000446"
+    },
+    {
+      "title": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
+      "date": "20261207",
+      "rcept_no": "20261207800533"
+    },
+    {
+      "title": "조회공시요구(풍문또는보도)              ",
+      "date": "20261207",
+      "rcept_no": "20261207800248"
+    },
     {
       "title": "주식등의대량보유상황보고서(일반)",
       "date": "20261204",
@@ -218,21 +233,6 @@
       "title": "임원ㆍ주요주주특정증권등소유상황보고서",
       "date": "20261201",
       "rcept_no": "20261201000371"
-    },
-    {
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261201",
-      "rcept_no": "20261201000315"
-    },
-    {
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261201",
-      "rcept_no": "20261201000261"
-    },
-    {
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "date": "20261201",
-      "rcept_no": "20261201000190"
     }
   ]
 }
