@@ -1,7 +1,7 @@
 {
   "stock_code": "005930",
   "corp_name": "삼성전자",
-  "updated_at": "2026-12-07T21:00:59.680858",
+  "updated_at": "2026-12-08T19:41:31.570501",
   "financials_yearly": [
     {
       "year": 2022,
@@ -31,34 +31,34 @@
     }
   ],
   "price": {
-    "current_price": 186100,
-    "prev_diff": -2700,
-    "prev_diff_rate": -1.43,
+    "current_price": 186200,
+    "prev_diff": 700,
+    "prev_diff_rate": 0.38,
     "market_status": "CLOSE",
-    "traded_at": "2026-12-07T20:00:00.000000+09:00",
+    "traded_at": "2026-12-08T20:00:00.000000+09:00",
     "per": 5.85,
     "eps": 31809.0,
     "source": "naver_realtime"
   },
   "consensus": {
-    "target_price": 458182,
+    "target_price": 462857,
     "recomm_mean": 4.0,
-    "consensus_date": "2026-12-04",
-    "forward_eps": 45487.0,
-    "forward_per": 4.09,
+    "consensus_date": "2026-12-07",
+    "forward_eps": 45460.0,
+    "forward_per": 4.1,
     "current_per": 5.85,
     "current_eps": 31809.0,
     "week52_high": 380000.0,
     "week52_low": 102700.0,
     "industry_code": "278",
-    "current_price": 186100,
-    "prev_diff": -2700,
-    "prev_diff_text": "하락",
-    "trade_date": "20261207"
+    "current_price": 186200,
+    "prev_diff": 700,
+    "prev_diff_text": "상승",
+    "trade_date": "20261208"
   },
   "forward_valuation": {
-    "forward_eps": 45487.0,
-    "forward_per": 4.09,
+    "forward_eps": 45460.0,
+    "forward_per": 4.1,
     "is_estimate": true,
     "note": "증권가 컨센서스 추정 EPS 기준 (네이버 모바일증권 API)"
   },
@@ -72,8 +72,8 @@
         {
           "code": "000660",
           "name": "SK하이닉스",
-          "per": 4.69,
-          "forward_per": 3.47
+          "per": 4.82,
+          "forward_per": 3.56
         },
         {
           "code": "402340",
@@ -84,20 +84,20 @@
         {
           "code": "042700",
           "name": "한미반도체",
-          "per": 83.46,
+          "per": 84.8,
           "forward_per": null
         },
         {
           "code": "036930",
           "name": "주성엔지니어링",
-          "per": 248.39,
+          "per": 260.91,
           "forward_per": null
         },
         {
           "code": "007660",
           "name": "이수페타시스",
-          "per": 25.84,
-          "forward_per": 20.78
+          "per": 26.81,
+          "forward_per": 21.56
         }
       ]
     },
@@ -109,42 +109,42 @@
     }
   },
   "technical": {
-    "ma5": 192760.0,
-    "ma20": 190830.0,
-    "ma60": 225168.3,
+    "ma5": 191040.0,
+    "ma20": 190275.0,
+    "ma60": 223780.0,
     "ma_alignment": "혼조",
-    "rsi14": 43.9,
+    "rsi14": 44.0,
     "macd": {
-      "macd": -7433.14,
-      "signal": -9980.84,
-      "histogram": 2547.69
+      "macd": -7169.14,
+      "signal": -9418.5,
+      "histogram": 2249.36
     },
-    "volume_surge_ratio": 0.9
+    "volume_surge_ratio": 0.67
   },
   "supply_demand": {
     "days_used": 5,
-    "foreigner_net_sum": 3637142.0,
-    "institution_net_sum": 2886481.0,
-    "individual_net_sum": -6196439.0,
-    "foreigner_streak_days": -2
+    "foreigner_net_sum": -533386.0,
+    "institution_net_sum": 3035745.0,
+    "individual_net_sum": -2379007.0,
+    "foreigner_streak_days": -3
   },
   "scores": {
     "short_term": {
       "score": 60,
       "factors": {
         "ma_alignment": "혼조",
-        "rsi14": 43.9,
-        "macd_histogram": 2547.69,
-        "volume_surge_ratio": 0.9
+        "rsi14": 44.0,
+        "macd_histogram": 2249.36,
+        "volume_surge_ratio": 0.67
       },
       "note": "이동평균 배열 + RSI + MACD + 거래량. 확정 매매신호 아님(참고용)."
     },
     "mid_term": {
-      "score": 69,
+      "score": 46,
       "factors": {
-        "foreigner_streak_days": -2,
-        "foreigner_net_sum": 3637142.0,
-        "target_upside_pct": 146.2
+        "foreigner_streak_days": -3,
+        "foreigner_net_sum": -533386.0,
+        "target_upside_pct": 148.6
       },
       "note": "외국인 수급 추이 + 목표주가 괴리율. 확정 매매신호 아님(참고용)."
     },
@@ -152,7 +152,7 @@
       "score": 77.9,
       "factors": {
         "revenue_yoy_pct": 10.9,
-        "target_upside_pct": 146.2,
+        "target_upside_pct": 148.6,
         "week52_position_pct": 30.1
       },
       "note": "성장률 + 목표주가 괴리율 + 52주위치. 자기 과거 PER밴드 비교는 아직 미반영. 확정 매매신호 아님(참고용)."
