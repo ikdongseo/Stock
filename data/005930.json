@@ -1,7 +1,7 @@
 {
   "stock_code": "005930",
   "corp_name": "삼성전자",
-  "updated_at": "2026-12-16T18:15:40.301643",
+  "updated_at": "2026-12-17T14:32:39.238802",
   "financials_yearly": [
     {
       "year": 2022,
@@ -31,39 +31,39 @@
     }
   ],
   "price": {
-    "current_price": 174800,
-    "prev_diff": 3100,
-    "prev_diff_rate": 1.81,
+    "current_price": 180800,
+    "prev_diff": 6800,
+    "prev_diff_rate": 3.91,
     "market_status": "CLOSE",
-    "traded_at": "2026-12-16T20:00:00.000000+09:00",
-    "per": 5.5,
+    "traded_at": "2026-12-17T20:00:00.000000+09:00",
+    "per": 5.68,
     "eps": 31809.0,
     "source": "naver_realtime"
   },
   "consensus": {
     "target_price": 460000,
     "recomm_mean": 4.0,
-    "consensus_date": "2026-12-15",
+    "consensus_date": "2026-12-16",
     "forward_eps": 45394.0,
-    "forward_per": 3.85,
-    "current_per": 5.5,
+    "forward_per": 3.98,
+    "current_per": 5.68,
     "current_eps": 31809.0,
     "week52_high": 380000.0,
-    "week52_low": 103300.0,
+    "week52_low": 104400.0,
     "industry_code": "278",
-    "current_price": 174800,
-    "prev_diff": 3100,
+    "current_price": 180800,
+    "prev_diff": 6800,
     "prev_diff_text": "상승",
-    "trade_date": "20261216"
+    "trade_date": "20261217"
   },
   "forward_valuation": {
     "forward_eps": 45394.0,
-    "forward_per": 3.85,
+    "forward_per": 3.98,
     "is_estimate": true,
     "note": "증권가 컨센서스 추정 EPS 기준 (네이버 모바일증권 API)"
   },
   "week52": {
-    "position_pct": 25.8
+    "position_pct": 27.7
   },
   "sector_comparison": {
     "domestic": {
@@ -72,32 +72,32 @@
         {
           "code": "000660",
           "name": "SK하이닉스",
-          "per": 4.51,
-          "forward_per": 3.33
+          "per": 4.76,
+          "forward_per": 3.52
         },
         {
           "code": "402340",
           "name": "SK스퀘어",
-          "per": 2.17,
-          "forward_per": 1.84
+          "per": 2.26,
+          "forward_per": 1.89
         },
         {
           "code": "042700",
           "name": "한미반도체",
-          "per": 85.65,
+          "per": 89.94,
           "forward_per": null
         },
         {
           "code": "036930",
           "name": "주성엔지니어링",
-          "per": 253.81,
+          "per": 264.97,
           "forward_per": null
         },
         {
           "code": "007660",
           "name": "이수페타시스",
-          "per": 25.94,
-          "forward_per": 20.86
+          "per": 26.61,
+          "forward_per": 21.4
         }
       ]
     },
@@ -109,51 +109,51 @@
     }
   },
   "technical": {
-    "ma5": 177640.0,
-    "ma20": 183570.0,
-    "ma60": 216006.7,
+    "ma5": 176460.0,
+    "ma20": 182740.0,
+    "ma60": 214686.7,
     "ma_alignment": "역배열",
-    "rsi14": 40.0,
+    "rsi14": 44.4,
     "macd": {
-      "macd": -7895.09,
-      "signal": -7976.85,
-      "histogram": 81.76
+      "macd": -7379.12,
+      "signal": -7857.31,
+      "histogram": 478.18
     },
-    "volume_surge_ratio": 0.91
+    "volume_surge_ratio": 0.99
   },
   "supply_demand": {
     "days_used": 5,
-    "foreigner_net_sum": -15940135.0,
-    "institution_net_sum": 2533450.0,
-    "individual_net_sum": 13391188.0,
-    "foreigner_streak_days": -4
+    "foreigner_net_sum": -18394089.0,
+    "institution_net_sum": 4401450.0,
+    "individual_net_sum": 14010964.0,
+    "foreigner_streak_days": -5
   },
   "scores": {
     "short_term": {
       "score": 45,
       "factors": {
         "ma_alignment": "역배열",
-        "rsi14": 40.0,
-        "macd_histogram": 81.76,
-        "volume_surge_ratio": 0.91
+        "rsi14": 44.4,
+        "macd_histogram": 478.18,
+        "volume_surge_ratio": 0.99
       },
       "note": "이동평균 배열 + RSI + MACD + 거래량. 확정 매매신호 아님(참고용)."
     },
     "mid_term": {
-      "score": 43,
+      "score": 40,
       "factors": {
-        "foreigner_streak_days": -4,
-        "foreigner_net_sum": -15940135.0,
-        "target_upside_pct": 163.2
+        "foreigner_streak_days": -5,
+        "foreigner_net_sum": -18394089.0,
+        "target_upside_pct": 154.4
       },
       "note": "외국인 수급 추이 + 목표주가 괴리율. 확정 매매신호 아님(참고용)."
     },
     "long_term": {
-      "score": 78.3,
+      "score": 78.1,
       "factors": {
         "revenue_yoy_pct": 10.9,
-        "target_upside_pct": 163.2,
-        "week52_position_pct": 25.8
+        "target_upside_pct": 154.4,
+        "week52_position_pct": 27.7
       },
       "note": "성장률 + 목표주가 괴리율 + 52주위치. 자기 과거 PER밴드 비교는 아직 미반영. 확정 매매신호 아님(참고용)."
     }
