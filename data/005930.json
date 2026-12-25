@@ -1,7 +1,7 @@
 {
   "stock_code": "005930",
   "corp_name": "삼성전자",
-  "updated_at": "2026-12-24T15:00:29.156168",
+  "updated_at": "2026-12-25T15:04:55.069000",
   "financials_yearly": [
     {
       "year": 2022,
@@ -43,7 +43,7 @@
   "consensus": {
     "target_price": 460000,
     "recomm_mean": 4.0,
-    "consensus_date": "2026-12-23",
+    "consensus_date": "2026-12-24",
     "forward_eps": 45205.0,
     "forward_per": 4.07,
     "current_per": 5.78,
